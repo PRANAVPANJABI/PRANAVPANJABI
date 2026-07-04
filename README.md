@@ -1,6 +1,6 @@
 # Hi there, I'm **Pranavkumar Panjabi** 👋
 
-### AI/ML Enthusiast \| Python Developer \| Machine Learning \| NLP \| Open to AI/ML Opportunities
+### AI/ML Enthusiast \| Machine Learning \| AI Engeering \| Open to AI/ML Opportunities
 
 I'm passionate about building practical AI/ML applications using Python
 and Machine Learning. I enjoy solving real-world problems through
