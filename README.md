@@ -45,8 +45,8 @@ technologies.
 
 -   **Movie Recommendation System** --- Content-based recommendation
     system using Python, NLP, TF-IDF, and Scikit-learn.
--   **Movie Search REST API** *(Uploading soon)* --- RESTful CRUD API
-    built with Node.js and Express.
+-   - **Movie Search REST API** — RESTful CRUD API built with Node.js and
+    Express featuring CRUD operations, movie search, genre filtering, and JSON-based data storage.
 -   **Smart File Organizer** --- Python automation project for
     organizing files by type.
 -   **Email Validation (Python)** --- Email validation using string
